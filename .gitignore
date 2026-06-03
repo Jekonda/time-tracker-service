@@ -1,0 +1,11 @@
+bin/
+obj/
+.dotnet/
+.dotnet-tools/
+.vs/
+.vscode/
+.idea/
+TestResults/
+*.user
+*.suo
+

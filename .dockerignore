@@ -1,0 +1,10 @@
+.dotnet/
+**/bin/
+**/obj/
+.git/
+.idea/
+.vs/
+.vscode/
+Dockerfile
+docker-compose.yml
+
